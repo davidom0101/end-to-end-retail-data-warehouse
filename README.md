@@ -1,4 +1,4 @@
-# Retail Data Platform
+# Retail Data Warehouse
 
 A retailer needs reliable daily sales reporting, but its data deliveries can contain duplicates, late orders, invalid records and corrections to past transactions. The pipeline must handle these changes without double counting sales or publishing incomplete results.
 
